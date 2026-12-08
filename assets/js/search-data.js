@@ -38,6 +38,9 @@ ninja.data = [{
           section: "News",},{id: "news-beginning-of-my-phd-first-year-at-sapienza-university-of-rome",
           title: 'Beginning of my PhD, first year at Sapienza University of Rome.',
           description: "",
+          section: "News",},{id: "news-beginning-of-my-second-year-of-phd-at-labri-university-of-bordeaux",
+          title: 'Beginning of my second year of PhD at LaBRI, University of Bordeaux.',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',

@@ -9,9 +9,15 @@ profile:
   image: pp.PNG
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Dept. of Computer Science, Sapienza University of Rome</p>
+    <p><strong>Dept. of Computer Science, Sapienza University of Rome</strong></p>
     <p>Building E</p>
     <p>Viale Regina Elena 295, 00161 Roma (RM)</p>
+
+    <br>
+    <p><strong>LaBRI, University of Bordeaux</strong></p>
+    <p>351 cours de la Libération</p>
+    <p>33405 Talence Cedex, France</p>
+
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -19,7 +25,7 @@ social: false # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: 6 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
